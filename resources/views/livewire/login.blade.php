@@ -22,7 +22,7 @@
                 </div>
             </div>
             <div class="text-sm text-blue-500">
-                <a href="/forget_password">Forget Password</a>
+                <a href="/forget-password">Forget Password</a>
             </div>
         
             <button type="submit" class="flex w-full py-3 rounded-2xl bg-blue-500 text-white items-center justify-center gap-2">
